@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of databases, database engines, tools, frameworks, platforms, learning resources, and communities.
+
+Databases are foundational to modern software systems, powering applications, analytics platforms, AI systems, websites, mobile applications, financial services, scientific research, and enterprise infrastructure. Understanding the database ecosystem helps developers, architects, administrators, and data professionals choose the right technologies for performance, scalability, reliability, and maintainability.
+
+This list is intended for software developers, database administrators, architects, data engineers, DevOps professionals, students, and researchers.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Relational Databases](#relational-databases)
@@ -19,14 +27,6 @@
 - [Communities](#communities)
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
-
-> A curated list of databases, database engines, tools, frameworks, platforms, learning resources, and communities.
-
-Databases are foundational to modern software systems, powering applications, analytics platforms, AI systems, websites, mobile applications, financial services, scientific research, and enterprise infrastructure. Understanding the database ecosystem helps developers, architects, administrators, and data professionals choose the right technologies for performance, scalability, reliability, and maintainability.
-
-This list is intended for software developers, database administrators, architects, data engineers, DevOps professionals, students, and researchers.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Relational Databases
 
