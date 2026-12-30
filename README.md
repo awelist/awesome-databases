@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of databases, database engines, tools, frameworks, platforms, learning resources, and communities.
 
@@ -10,7 +10,7 @@ Databases are foundational to modern software systems, powering applications, an
 
 This list is intended for software developers, database administrators, architects, data engineers, DevOps professionals, students, and researchers.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -154,16 +154,16 @@ Communities, forums, and discussion groups.
 
 ## Related Awesome Lists
 
-- [Awesome PostgreSQL](https://github.com/brandonhimpfen/awesome-postgresql) — Resources, tools, and learning materials for PostgreSQL.
-- [Awesome MySQL](https://github.com/brandonhimpfen/awesome-mysql) — Resources, tools, and learning materials for MySQL.
-- [Awesome SQLite](https://github.com/brandonhimpfen/awesome-sqlite) — Resources, tools, and learning materials for SQLite.
-- [Awesome MongoDB](https://github.com/brandonhimpfen/awesome-mongodb) — Resources, tools, and learning materials for MongoDB.
-- [Awesome Cassandra](https://github.com/brandonhimpfen/awesome-cassandra) — Resources, tools, and learning materials for Apache Cassandra.
-- [Awesome CouchDB](https://github.com/brandonhimpfen/awesome-couchdb) — Resources, tools, and learning materials for Apache CouchDB.
-- [Awesome Redis](https://github.com/brandonhimpfen/awesome-redis) — Resources, tools, and learning materials for Redis.
-- [Awesome SQL](https://github.com/brandonhimpfen/awesome-sql) — SQL databases, tools, clients, and learning resources.
-- [Awesome Data Engineering](https://github.com/brandonhimpfen/awesome-data-engineering) — Data pipelines, infrastructure, and engineering resources.
-- [Awesome Data Science](https://github.com/brandonhimpfen/awesome-data-science) — Data science tools, workflows, and educational resources.
+- [Awesome PostgreSQL](https://github.com/awelist/awesome-postgresql) — Resources, tools, and learning materials for PostgreSQL.
+- [Awesome MySQL](https://github.com/awelist/awesome-mysql) — Resources, tools, and learning materials for MySQL.
+- [Awesome SQLite](https://github.com/awelist/awesome-sqlite) — Resources, tools, and learning materials for SQLite.
+- [Awesome MongoDB](https://github.com/awelist/awesome-mongodb) — Resources, tools, and learning materials for MongoDB.
+- [Awesome Cassandra](https://github.com/awelist/awesome-cassandra) — Resources, tools, and learning materials for Apache Cassandra.
+- [Awesome CouchDB](https://github.com/awelist/awesome-couchdb) — Resources, tools, and learning materials for Apache CouchDB.
+- [Awesome Redis](https://github.com/awelist/awesome-redis) — Resources, tools, and learning materials for Redis.
+- [Awesome SQL](https://github.com/awelist/awesome-sql) — SQL databases, tools, clients, and learning resources.
+- [Awesome Data Engineering](https://github.com/awelist/awesome-data-engineering) — Data pipelines, infrastructure, and engineering resources.
+- [Awesome Data Science](https://github.com/awelist/awesome-data-science) — Data science tools, workflows, and educational resources.
 
 ## Contribute
 
